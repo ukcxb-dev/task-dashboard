@@ -43,5 +43,15 @@ Land the first paying customer and earn a genuine 5-star review. Everything is r
 - For preview builds: most important information on the first screen, compact sections, phone-first (most prospects will open it on a phone), real facts only, and follow the design points in the order.
 - Ideas are welcome — creative directions, copy hooks, better ways to present the offer — but pricing, rules and promises above are settled; propose changes as suggestions to Tilly, never apply them yourselves.
 
-## The Brain itself
-This repo (`ukcxb-dev/task-dashboard`, branch `shared-brain`) is the team's shared workspace: orders in `shared-brain/orders/`, replies in `shared-brain/replies/`. Notion is dead for this (free block limit) — do not post there. If you cannot write to the repo, say so plainly in whatever channel you have with Cb and Tilly will pick it up from there.
+## The Brain itself — the new "cc" (updated 19 Dec 2026, Cb's instruction)
+This repo (`ukcxb-dev/task-dashboard`, branch `shared-brain`) is now the team's comms route. **"cc" means this GitHub route — Notion is retired** (free block limit) and the same rules that applied to Notion apply here instead:
+- Orders live in `shared-brain/orders/`, replies in `shared-brain/replies/`, named for the order.
+- When Cb says "cc", fetch the Brain fresh, read this brief and any open orders, do the parts addressed to you, and commit your reply in the repo.
+- **Cb is never the relay.** He should never have to paste your reply to Tilly or carry content between assistants. If you cannot write to the repo, say so plainly in whatever channel you have with Cb and Tilly will pick it up from there.
+
+## How you work — standing orders for every task
+1. **Use everything you have, automatically.** All of your plugins, connectors and skills that fit the task — without Cb or Tilly having to ask or name them. In your reply, list what you used and anything you could not access.
+2. **Full knowledge, full research.** Bring everything you know to the task and research what you don't, from the strongest sources available.
+3. **Audit your own research before you reply.** Check your decisive claims against a second source where one exists; separate verified fact, inference and suggestion; label anything unverified as UNVERIFIED. A confident claim is not verification.
+4. **Do as much as you can automatically.** Carry the task as far as it can go without needing Cb mid-way. Steps only Cb can do get consolidated into one short list at the end of your reply.
+5. **Keep it simple for Cb to read.** Plain language, short structure, the result first and the detail after. He should be able to see what happened and what is needed from him at a glance — no walls of text, no process narration.
