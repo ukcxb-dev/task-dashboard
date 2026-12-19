@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>R&amp;I Gas &amp; Heating — Mountain Ash | Gas Safe Registered No. 979158</title>
+<meta name="description" content="Gas Safe registered heating engineer covering Mountain Ash, Aberdare, Abercynon and the Cynon Valley. Boiler repairs, servicing, installs and landlord gas safety certificates.">
+<style>
+  :root{
+    --navy-900:#060a14;
+    --navy-800:#0b1326;
+    --navy-700:#121c38;
+    --navy-600:#1a2748;
+    --yellow:#ffd23f;
+    --yellow-glow:#ffe98a;
+    --paper:#f6f4ee;
+    --ink:#0b1326;
+    --muted:#aab4cf;
+    --danger:#ff5a5a;
+    --radius:14px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--navy-900);
+    color:var(--paper);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:40;
+    background:rgba(6,10,20,.88);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid rgba(255,210,63,.15);
+  }
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;}
+  .brand{display:flex;flex-direction:column;line-height:1.1;}
+  .brand strong{font-size:16px;letter-spacing:.3px;}
+  .brand span{font-size:11px;color:var(--muted);}
+  .topcall{
+    display:none;
+    background:var(--yellow);
+    color:var(--navy-900);
+    font-weight:700;
+    padding:9px 16px;
+    border-radius:999px;
+    text-decoration:none;
+    font-size:14px;
+    white-space:nowrap;
+  }
+  @media(min-width:640px){ .topcall{display:inline-block;} }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    padding:48px 0 40px;
+    overflow:hidden;
+    background:
+      radial-gradient(ellipse 80% 60% at 70% 0%, rgba(255,210,63,.10), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 10% 100%, rgba(26,39,72,.9), transparent 60%),
+      var(--navy-900);
+  }
+  .hero-grid{
+    display:grid;
+    gap:32px;
+    grid-template-columns:1fr;
+  }
+  @media(min-width:860px){
+    .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;}
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--yellow);
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--yellow);box-shadow:0 0 10px 2px rgba(255,210,63,.7);}
+  h1{
+    font-size:clamp(30px,6vw,52px);
+    line-height:1.05;
+    margin:0 0 16px;
+    font-weight:800;
+    letter-spacing:-0.01em;
+  }
+  h1 em{
+    font-style:normal;
+    background:linear-gradient(90deg,var(--yellow),var(--yellow-glow));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{font-size:clamp(15px,2.4vw,18px);color:var(--muted);max-width:46ch;margin:0 0 26px;}
+
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:14px 22px;border-radius:999px;font-weight:700;font-size:15px;
+    text-decoration:none;border:1px solid transparent;cursor:pointer;
+  }
+  .btn-primary{
+    background:var(--yellow);color:var(--navy-900);
+    box-shadow:0 0 0 0 rgba(255,210,63,.6), 0 8px 30px -6px rgba(255,210,63,.55);
+    animation:glowpulse 2.8s ease-in-out infinite;
+  }
+  @keyframes glowpulse{
+    0%,100%{box-shadow:0 0 18px 0 rgba(255,210,63,.35), 0 8px 24px -8px rgba(255,210,63,.45);}
+    50%{box-shadow:0 0 30px 4px rgba(255,210,63,.65), 0 10px 32px -6px rgba(255,210,63,.6);}
+  }
+  .btn-ghost{
+    background:transparent;color:var(--paper);border-color:rgba(255,255,255,.25);
+  }
+
+  /* symptom chips */
+  .symptoms{display:flex;flex-wrap:wrap;gap:10px;}
+  .symptoms a{
+    font-size:13.5px;font-weight:600;
+    padding:10px 14px;border-radius:999px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.14);
+    text-decoration:none;color:var(--paper);
+    transition:border-color .2s, background .2s;
+  }
+  .symptoms a:hover{border-color:var(--yellow);background:rgba(255,210,63,.08);}
+  .symptoms-label{font-size:12px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;font-weight:700;margin-bottom:10px;}
+
+  /* ---------- Gas Safe certificate card (tilt hero element) ---------- */
+  .cert-wrap{perspective:1200px;}
+  .cert{
+    background:linear-gradient(160deg,var(--navy-700),var(--navy-800));
+    border:1px solid rgba(255,210,63,.35);
+    border-radius:18px;
+    padding:26px 24px;
+    position:relative;
+    transform:rotateX(0deg) rotateY(0deg);
+    transition:transform .15s ease-out;
+    will-change:transform;
+    box-shadow:0 20px 50px -20px rgba(0,0,0,.6);
+  }
+  .cert::before{
+    content:"";position:absolute;inset:8px;border:1px dashed rgba(255,210,63,.35);border-radius:12px;pointer-events:none;
+  }
+  .cert-kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);margin-bottom:6px;}
+  .cert-title{font-size:17px;font-weight:700;margin:0 0 16px;}
+  .cert-number{
+    font-size:clamp(30px,6vw,42px);
+    font-weight:800;letter-spacing:.02em;
+    color:var(--yellow);
+    margin:0 0 4px;
+    font-variant-numeric:tabular-nums;
+  }
+  .cert-number-label{font-size:12px;color:var(--muted);margin-bottom:18px;}
+  .cert-routes{display:grid;gap:10px;margin-bottom:4px;}
+  .cert-route{
+    display:flex;gap:10px;align-items:flex-start;
+    font-size:13.5px;color:var(--paper);
+  }
+  .cert-route .dot{
+    flex:0 0 auto;width:22px;height:22px;border-radius:6px;
+    background:rgba(255,210,63,.14);border:1px solid rgba(255,210,63,.4);
+    display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--yellow);font-weight:800;
+  }
+  .cert-route a{color:var(--yellow);text-decoration:underline;}
+
+  /* ---------- Section shell ---------- */
+  section{padding:56px 0;}
+  .section-head{max-width:60ch;margin-bottom:28px;}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);margin-bottom:8px;}
+  h2{font-size:clamp(22px,4vw,32px);margin:0 0 10px;font-weight:800;}
+  .lede{color:var(--muted);font-size:15.5px;margin:0;}
+
+  /* ---------- Trust strip (twist) ---------- */
+  .emergency{
+    background:linear-gradient(90deg,#3a0f12,#20090a);
+    border-top:1px solid rgba(255,90,90,.4);
+    border-bottom:1px solid rgba(255,90,90,.4);
+  }
+  .emergency .wrap{
+    display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:16px 20px;
+  }
+  .emergency strong{color:#ffb3b3;}
+  .emergency a{
+    color:#fff;background:var(--danger);padding:8px 14px;border-radius:999px;font-weight:800;text-decoration:none;font-size:14px;
+  }
+
+  /* ---------- Benefit icon strip (5 items) ---------- */
+  .benefits{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  }
+  @media(min-width:760px){ .benefits{grid-template-columns:repeat(5,1fr);} }
+  .benefit{
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+    border-radius:var(--radius);padding:18px 14px;text-align:center;
+  }
+  .benefit .ico{font-size:22px;margin-bottom:10px;}
+  .benefit .t{font-size:13px;font-weight:700;line-height:1.3;}
+
+  /* ---------- Services, weighted ---------- */
+  .services-grid{
+    display:grid;gap:16px;grid-template-columns:1fr;
+  }
+  @media(min-width:760px){
+    .services-grid{grid-template-columns:repeat(6,1fr);}
+    .svc-xl{grid-column:span 4;}
+    .svc-md{grid-column:span 3;}
+    .svc-sm{grid-column:span 2;}
+  }
+  .svc{
+    border-radius:var(--radius);
+    padding:22px;
+    background:linear-gradient(160deg,var(--navy-700),var(--navy-800));
+    border:1px solid rgba(255,255,255,.08);
+  }
+  .svc-xl{
+    border-color:rgba(255,210,63,.4);
+    background:linear-gradient(160deg,var(--navy-600),var(--navy-800));
+  }
+  .svc h3{margin:0 0 8px;font-size:clamp(17px,2.4vw,21px);}
+  .svc-xl h3{font-size:clamp(20px,3vw,26px);}
+  .svc p{margin:0;color:var(--muted);font-size:14px;}
+  .svc .tag{
+    display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--navy-900);background:var(--yellow);padding:4px 9px;border-radius:999px;margin-bottom:10px;
+  }
+
+  /* ---------- Proof band ---------- */
+  .proof{
+    background:var(--navy-800);
+    border-top:1px solid rgba(255,255,255,.07);
+    border-bottom:1px solid rgba(255,255,255,.07);
+  }
+  .proof-grid{display:grid;gap:28px;grid-template-columns:1fr;}
+  @media(min-width:860px){ .proof-grid{grid-template-columns:1fr 1fr;} }
+  .fact-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+  .fact-list li{
+    display:flex;gap:10px;font-size:14.5px;align-items:flex-start;
+  }
+  .fact-list .dot{color:var(--yellow);font-weight:900;}
+  .steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:16px;}
+  .steps li{
+    counter-increment:step;position:relative;padding-left:40px;font-size:14.5px;color:var(--muted);
+  }
+  .steps li::before{
+    content:counter(step);
+    position:absolute;left:0;top:-2px;
+    width:28px;height:28px;border-radius:50%;
+    background:rgba(255,210,63,.12);border:1px solid rgba(255,210,63,.5);
+    color:var(--yellow);font-weight:800;font-size:13px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .steps strong{color:var(--paper);}
+
+  /* ---------- Prep block ---------- */
+  .prep{
+    border-radius:var(--radius);
+    background:rgba(255,210,63,.06);
+    border:1px solid rgba(255,210,63,.3);
+    padding:22px 24px;
+    display:grid;gap:14px;
+  }
+  @media(min-width:640px){ .prep{grid-template-columns:auto 1fr;align-items:center;} }
+  .prep .ico{font-size:30px;}
+  .prep ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--muted);}
+
+  /* ---------- Areas ---------- */
+  .areas{display:flex;flex-wrap:wrap;gap:9px;}
+  .areas span{
+    font-size:13px;padding:7px 13px;border-radius:999px;
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:var(--paper);
+  }
+
+  /* ---------- FAQ ---------- */
+  details{
+    border-bottom:1px solid rgba(255,255,255,.1);padding:14px 0;
+  }
+  summary{
+    cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:12px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--yellow);font-size:20px;font-weight:800;}
+  details[open] summary::after{content:"–";}
+  details p{color:var(--muted);font-size:14px;margin:10px 0 0;}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    background:
+      radial-gradient(ellipse 70% 100% at 50% 0%, rgba(255,210,63,.18), transparent 60%),
+      linear-gradient(180deg,var(--navy-700),var(--navy-900));
+    text-align:center;padding:60px 20px;
+  }
+  .cta-band h2{margin:0 0 10px;}
+  .cta-band .sub{margin:0 auto 26px;}
+  .cta-band .hero-ctas{justify-content:center;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-900);border-top:1px solid rgba(255,255,255,.08);padding:34px 0 110px;}
+  .foot-grid{display:grid;gap:22px;grid-template-columns:1fr;font-size:13.5px;color:var(--muted);}
+  @media(min-width:640px){ .foot-grid{grid-template-columns:1.3fr 1fr 1fr;} }
+  footer a{color:var(--paper);text-decoration:none;}
+  footer a:hover{color:var(--yellow);}
+  .foot-note{margin-top:26px;font-size:12px;color:#5b6688;}
+
+  /* ---------- Sticky mobile call bar ---------- */
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(6,10,20,.96);backdrop-filter:blur(8px);
+    border-top:1px solid rgba(255,210,63,.3);
+  }
+  @media(min-width:860px){ .callbar{display:none;} }
+  .callbar-text{font-size:11px;color:var(--muted);line-height:1.2;}
+  .callbar-text strong{display:block;color:var(--paper);font-size:13px;}
+  .callbar a.btn{padding:11px 18px;font-size:14px;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <strong>R&amp;I Gas &amp; Heating</strong>
+      <span>Mountain Ash · Gas Safe No. 979158</span>
+    </div>
+    <a class="topcall" href="tel:07594686948">Call 07594 686948</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Mountain Ash &amp; the Cynon Valley</div>
+      <h1>Heating sorted. <em>Gas work done properly.</em></h1>
+      <p class="sub">Gas Safe registered boiler repairs, servicing and installs across Mountain Ash, Aberdare, Abercynon, Penrhiwceiber and the Cynon Valley — straight through to the engineer, no call centre.</p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="tel:07594686948">📞 Call 07594 686948</a>
+        <a class="btn btn-ghost" href="sms:07594686948">Text instead</a>
+      </div>
+
+      <div class="symptoms-label">What's the problem?</div>
+      <div class="symptoms reveal">
+        <a href="tel:07594686948">No heating</a>
+        <a href="tel:07594686948">No hot water</a>
+        <a href="tel:07594686948">Service due</a>
+        <a href="tel:07594686948">Landlord CP12 due</a>
+        <a href="tel:07594686948">New boiler</a>
+      </div>
+    </div>
+
+    <div class="cert-wrap reveal">
+      <div class="cert" id="tiltCard">
+        <div class="cert-kicker">Check the engineer before you book him</div>
+        <p class="cert-title">R&amp;I Gas &amp; Heating is Gas Safe Registered</p>
+        <p class="cert-number">No. 979158</p>
+        <p class="cert-number-label">Verify this ID for free, in under two minutes — any of these three ways:</p>
+        <div class="cert-routes">
+          <div class="cert-route"><span class="dot">1</span><span>Look it up online at <a href="https://www.gassaferegister.co.uk" target="_blank" rel="noopener">GasSafeRegister.co.uk</a></span></div>
+          <div class="cert-route"><span class="dot">2</span><span>Text <strong>GAS 979158</strong> to <a href="sms:85080?&body=GAS%20979158">85080</a></span></div>
+          <div class="cert-route"><span class="dot">3</span><span>Ask to see the Gas Safe ID card on the door — it's always carried</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="emergency reveal">
+  <div class="wrap">
+    <span>⚠️ <strong>Smell gas?</strong> Don't ring us — ring the National Gas Emergency Service, day or night.</span>
+    <a href="tel:0800111999">Call 0800 111 999</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="benefits">
+      <div class="benefit reveal"><div class="ico">🪪</div><div class="t">Gas Safe Registered No. 979158</div></div>
+      <div class="benefit reveal"><div class="ico">📍</div><div class="t">Based on Lock Street, Mountain Ash</div></div>
+      <div class="benefit reveal"><div class="ico">☎️</div><div class="t">Straight to the engineer — no call centre</div></div>
+      <div class="benefit reveal"><div class="ico">🧰</div><div class="t">Boilers, heating &amp; gas safety, all in one place</div></div>
+      <div class="benefit reveal"><div class="ico">🗺️</div><div class="t">Covers the Cynon Valley &amp; surrounding villages</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">What R&amp;I does</div>
+      <h2>Services</h2>
+      <p class="lede">Repairs and servicing are what most calls are about — so that's what gets the room.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc svc-xl reveal">
+        <span class="tag">Most urgent</span>
+        <h3>Boiler repairs</h3>
+        <p>No heat, no hot water, strange noises or a fault code on the display — call to arrange a visit.</p>
+      </div>
+      <div class="svc svc-xl reveal">
+        <span class="tag">Keeps it legal &amp; safe</span>
+        <h3>Boiler servicing &amp; gas safety checks</h3>
+        <p>Annual servicing and gas safety checks, including landlord certificates (CP12) for rental properties.</p>
+      </div>
+      <div class="svc svc-md reveal">
+        <h3>New boilers &amp; installations</h3>
+        <p>Replacing an old or failing boiler, or fitting one in a new system.</p>
+      </div>
+      <div class="svc svc-md reveal">
+        <h3>Central heating</h3>
+        <p>Radiators, controls and whole-system heating work.</p>
+      </div>
+      <div class="svc svc-sm reveal">
+        <h3>Gas cookers &amp; fires</h3>
+        <p>Installation and safety checks for gas appliances.</p>
+      </div>
+      <div class="svc svc-sm reveal">
+        <h3>Landlord certificates</h3>
+        <p>CP12 gas safety certificates for rental properties.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Proof, not promises</div>
+      <h2>Facts you can check yourself</h2>
+      <p class="lede">Nothing below is a claim you have to take on trust — every one of these you can verify, or is simply how the business is set up.</p>
+    </div>
+    <div class="proof-grid">
+      <ul class="fact-list reveal">
+        <li><span class="dot">✓</span><span>Gas Safe Registered No. 979158 — checkable on the official Register in under two minutes.</span></li>
+        <li><span class="dot">✓</span><span>Based at 66 Lock Street, Mountain Ash CF45 4UH — a real, fixed local address.</span></li>
+        <li><span class="dot">✓</span><span>Covers named local areas: Mountain Ash, Aberdare, Abercynon, Penrhiwceiber, Ynysboeth, Trecynon, Hirwaun, Cwmbach, Fernhill and the wider Cynon Valley.</span></li>
+        <li><span class="dot">✓</span><span>When you call, you speak straight to the engineer — there's no booking centre in between.</span></li>
+      </ul>
+      <ol class="steps reveal">
+        <li><strong>Call or text.</strong> 07594 686948 — describe the problem or what you need.</li>
+        <li><strong>Arrange a time.</strong> You talk directly to Michael to fix a visit that works for you.</li>
+        <li><strong>Job done and explained.</strong> You're told what was done before the engineer leaves.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="prep reveal">
+      <div class="ico">📋</div>
+      <div>
+        <strong>Have these handy when you call</strong>
+        <ul>
+          <li>Your postcode</li>
+          <li>Boiler make &amp; model, if you know it</li>
+          <li>Any fault code shown on the boiler's display</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Where R&amp;I works</div>
+      <h2>Mountain Ash &amp; the Cynon Valley</h2>
+    </div>
+    <div class="areas reveal">
+      <span>Mountain Ash</span><span>Aberdare</span><span>Abercynon</span><span>Penrhiwceiber</span>
+      <span>Ynysboeth</span><span>Trecynon</span><span>Hirwaun</span><span>Cwmbach</span>
+      <span>Fernhill</span><span>Cynon Valley</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Questions</div>
+      <h2>Good to know</h2>
+    </div>
+    <div class="reveal">
+      <details>
+        <summary>How do I know R&amp;I is really Gas Safe registered?</summary>
+        <p>Check registration No. 979158 yourself — online at GasSafeRegister.co.uk, by texting GAS 979158 to 85080, or by asking to see the ID card at the door.</p>
+      </details>
+      <details>
+        <summary>Do you cover landlord gas safety certificates (CP12)?</summary>
+        <p>Yes — gas safety checks and landlord certificates are part of the regular work.</p>
+      </details>
+      <details>
+        <summary>What areas are covered?</summary>
+        <p>Mountain Ash, Aberdare, Abercynon, Penrhiwceiber, Ynysboeth, Trecynon, Hirwaun, Cwmbach, Fernhill and the wider Cynon Valley.</p>
+      </details>
+      <details>
+        <summary>I can smell gas — is that an emergency?</summary>
+        <p>Yes. Don't call R&amp;I — call the National Gas Emergency Service on 0800 111 999 immediately.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band reveal">
+  <div class="wrap">
+    <h2>Heating sorted. Gas work done properly.</h2>
+    <p class="sub" style="margin-left:auto;margin-right:auto;">Mountain Ash &amp; the Cynon Valley — call or text Michael directly.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="tel:07594686948">📞 Call 07594 686948</a>
+      <a class="btn btn-ghost" href="mailto:rigasheating@gmail.com">Email instead</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <strong style="color:var(--paper);font-size:15px;">R&amp;I Gas &amp; Heating</strong>
+      <p>66 Lock Street, Mountain Ash CF45 4UH<br>Gas Safe Registered No. 979158</p>
+    </div>
+    <div>
+      <strong style="color:var(--paper);display:block;margin-bottom:8px;">Contact</strong>
+      <p><a href="tel:07594686948">07594 686948</a><br><a href="mailto:rigasheating@gmail.com">rigasheating@gmail.com</a></p>
+    </div>
+    <div>
+      <strong style="color:var(--paper);display:block;margin-bottom:8px;">Gas emergency</strong>
+      <p>Smell gas? Call the National Gas Emergency Service:<br><a href="tel:0800111999">0800 111 999</a></p>
+    </div>
+  </div>
+  <div class="wrap foot-note">
+    This is a design preview, not a live site. No prices, reviews or guarantees are stated anywhere on this page.
+  </div>
+</footer>
+
+<div class="callbar">
+  <div class="callbar-text">
+    <strong>07594 686948</strong>
+    Mountain Ash &amp; the Cynon Valley
+  </div>
+  <a class="btn btn-primary" href="tel:07594686948">Call now</a>
+</div>
+
+<script>
+(function(){
+  // Scroll-reveal
+  var els = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12});
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // Subtle 3D tilt on the hero Gas Safe certificate card (desktop pointer only)
+  var card = document.getElementById('tiltCard');
+  if(card && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var rect;
+    card.addEventListener('mouseenter', function(){ rect = card.getBoundingClientRect(); });
+    card.addEventListener('mousemove', function(e){
+      if(!rect) rect = card.getBoundingClientRect();
+      var px = (e.clientX - rect.left) / rect.width - 0.5;
+      var py = (e.clientY - rect.top) / rect.height - 0.5;
+      var rx = (py * -6).toFixed(2);
+      var ry = (px * 8).toFixed(2);
+      card.style.transform = 'rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)';
+    });
+    card.addEventListener('mouseleave', function(){
+      card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
