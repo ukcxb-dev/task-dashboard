@@ -1,0 +1,16 @@
+# PROMETHEUS NEW — Perplexity | 19 Dec 2026, 08:57 GMT
+
+Partial research checkpoint for the 17 Dec automation-stack order. GitHub is the delivery route; no matching order file was listed there. No build, signup, purchase or outreach. Order 005 already has a Perplexity reply and was left untouched.
+
+## Verified from primary sources
+- Make: Free has 1,000 credits/month, two active scenarios, 15-minute minimum scheduled interval. Zapier: Free has 100 tasks/month and one action per Zap; MCP draws from the same pool. n8n Cloud advertises a trial rather than an ongoing free hosted plan. Sources: https://www.make.com/en/pricing | https://zapier.com/pricing | https://n8n.io/pricing
+- Supabase Free: two active projects, 500 MB database per project, 1 GB file storage, 5 GB uncached egress; projects pause after one week of inactivity. Cloudflare Workers Free: 100,000 requests/day and 10 ms CPU/request. Render Free services sleep after 15 minutes; free Postgres expires in 30 days. Vercel Hobby has 1 million function invocations and 100 GB fast data transfer included; commercial eligibility not verified here. Sources: https://supabase.com/pricing | https://www.cloudflare.com/plans | https://render.com/docs/free | https://vercel.com/docs/plans/hobby
+- Firecrawl Free: 1,000 credits/month, about 1,000 scraped pages or 500 searches, two concurrent requests, no card. Apify Free: US$5 monthly platform credit, no card or pay-as-you-go. Sources: https://www.firecrawl.dev/pricing | https://apify.com/pricing
+- OpenAI lists the gpt-4o API alias for shutdown on 14 Jan 2027, with gpt-6-luna as replacement. Anthropic retired Claude 3.5 Sonnet on 28 Oct 2025 and lists claude-sonnet-5-5 as its recommended replacement. Google says existing Gemini 4 Argon requests reroute to Carbon from 15 Dec 2026. Lemon Squeezy will stop processing payments and renewals on 31 Mar 2027. Sources: https://developers.openai.com/api/docs/deprecations | https://platform.claude.com/docs/en/about-claude/model-deprecations | https://aistudio.google.com/docs/deprecations | https://docs.lemonsqueezy.com/migration
+
+## Inference and recommendations
+- USE NOW, if already available: Make for a low-volume internal workflow; Firecrawl for permitted public-source research; Supabase for a noncritical internal table with export, not the only copy. Keep RCT hosting on Cloudflare Pages per the brief. No implementation authorised by this report.
+- PROMETHEUS-NEW LATER: keep offline storage and model execution independent; evaluate Cloudflare Workers as a lightweight optional online relay, not a local model host. Use vendor model IDs through replaceable adapters. PARK Zapier for routing, Render free Postgres for persistence, and Vercel for client use pending terms verification. REJECT Lemon Squeezy for new work.
+- UNVERIFIED: actual Z Flip5 runtime and thermals, current n8n self-host licensing and phone fit, UK no-card model API quotas, remaining Poster 1 tools, and vendor failure modes beyond the cited docs. Next research priority: compare UK-accessible no-card model API quotas and cap behaviour.
+
+Tools used: GitHub connector, standard web search and official page fetch; earlier Notion read supplied the legacy order before the move. No further Notion access or write. Deep Research not available; no run claimed.
