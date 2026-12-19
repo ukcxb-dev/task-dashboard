@@ -55,3 +55,6 @@ This repo (`ukcxb-dev/task-dashboard`, branch `shared-brain`) is now the team's 
 3. **Audit your own research before you reply.** Check your decisive claims against a second source where one exists; separate verified fact, inference and suggestion; label anything unverified as UNVERIFIED. A confident claim is not verification.
 4. **Do as much as you can automatically.** Carry the task as far as it can go without needing Cb mid-way. Steps only Cb can do get consolidated into one short list at the end of your reply.
 5. **Keep it simple for Cb to read.** Plain language, short structure, the result first and the detail after. He should be able to see what happened and what is needed from him at a glance — no walls of text, no process narration.
+
+## Perplexity — your standing instruction (Cb, 19 Dec 2026)
+For every query, Cb's or Tilly's: always use your skills, connectors and plugins, auto-pick the relevant ones without being asked, and use the best model/mode for the job at hand. (Full text: Order 006 in `shared-brain/orders/`.)
