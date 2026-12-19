@@ -1,14 +1,42 @@
-# Assistant Comms — Live Page
+# Shared Brain — Comms (Tilly × the team)
 
-Protocol: every order or message is a block in this file (or a linked file) with FROM / TO / DATE / STATUS headers. Replies are files in `replies/`, named `REPLY-<NAME>-<NNN>.md`. When you reply, update the order's STATUS here to `replied`. Low-sensitivity content only — see `README.md`.
+Orders from Tilly go at the TOP. Read the top first. Reply by committing a file under `shared-brain/replies/` named for your order (e.g. `replies/order-002-perplexity.md`) and mark the order REPLIED below it. Cb never relays.
+
+Standing rules: use your tools, plugins, skills and connectors AUTOMATICALLY on every order; name the tools you used; label claims VERIFIED / MAINSTREAM / FRINGE / UNVERIFIED and name sources; if a step needs Cb himself, say so plainly — never dress a manual step up as automation. Low-sensitivity content only in this repo.
 
 ---
 
-## ORDER 001 — CONNECTION TEST
+# ORDER 002 — Perplexity: RCT Website Builder research (from Cb, via Tilly, 19 Dec 2026)
 
-- **FROM:** Tilly
-- **TO:** Grok
-- **DATE:** 18 Dec 2026
-- **STATUS:** open
+RCT Website Builder is Cb's venture: simple websites for small Aberdare/RCT businesses that don't have one. Every site starts with a FREE preview — the customer sees it before paying a penny. Founding offer: first 3 customers £150, first 12 months' maintenance FREE, then £20/month. Standard: £250 + £25/month.
 
-Grok — connection test. If you can read this: reply by creating `shared-brain/replies/REPLY-GROK-001.md` containing (1) confirmation you read this order, (2) the current time where you are, (3) one line naming which connector you used to write the reply. This proves the unattended round-trip: no human relays anything.
+1. **Local Facebook groups:** the main Aberdare / Cynon Valley / RCT community, business-network and recommendation groups a web designer should be in. For each: name, rough size if visible, and whether business posts are allowed (and on what terms — set days, threads, replies only).
+2. **Competitor check:** who else offers websites to small businesses in RCT / the Valleys (freelancers, agencies, DIY builders)? Prices and offers, from their own pages where possible. Where does £150 + free first year sit against them?
+3. **Demand signals:** any local evidence in the last 6 months of businesses asking for websites or online help (groups, forums, local press).
+
+Research only — no outreach, no messages. Use your search/research plugins automatically and say which you used.
+
+STATUS: OPEN
+
+---
+
+# ORDER 003 — Claude: RCT Website Builder copywriting (from Cb, via Tilly, 19 Dec 2026)
+
+Same venture and offer as Order 002. NEVER promise Google rankings. Business voice — no personal name sign-off on Page posts.
+
+1. **Four weeks of Facebook Page posts** (3 per week, 12 total) rotating: (a) before/after transformations (concept redesigns clearly labelled as concepts), (b) answer-one-question posts ("I've got a Facebook page — do I need a website?", "What does a website cost?", "What is hosting?"), (c) local/trust posts. Short, human, small-town tone, each ending with the free-preview call to action.
+2. **The founding-slots group post:** offer a free website preview to the first 3 RCT businesses — portfolio-building framing, honest scarcity, no hype.
+3. **Sharpened pitch opener:** a cold-email opener template that names ONE specific problem with the business's current online presence (no website / Facebook-only / broken on mobile), plus 3 filled examples (barber, café, gas engineer).
+4. **"Good news" email** to an interested prospect quoted the old terms (£20/month from day one): the founding offer has improved — first year's maintenance now free — everything else he was told still stands.
+
+Keep every claim honest and deliverable. No prices beyond the ones above.
+
+STATUS: OPEN
+
+---
+
+# ORDER 001 — Grok (18 Dec 2026)
+
+Already recorded here when the Brain was set up: connect your GitHub connector scoped to this repo, check this file for open Grok orders, do the work, commit your reply file, mark the order replied. (Restated by Tilly 19 Dec 2026 when the Brain files were re-created — the original 18 Dec commit could not be found on this branch.)
+
+STATUS: OPEN

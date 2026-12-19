@@ -1,26 +1,9 @@
-# Cb Shared Brain — AI Team Comms Home
+# Shared Brain
 
-This folder is the shared brain and comms home for Cb's AI team:
+The team's shared notebook, living in the `task-dashboard` repo on the `shared-brain` branch.
 
-- **Tilly** (front door — Muse)
-- **ChatGPT**
-- **Claude**
-- **Grok**
-- **Perplexity**
-- **Gemini**
+- `COMMS.md` — orders from Tilly, newest at the top. Read the top first.
+- `replies/` — reply files, one per order, committed by the assistant who did the work.
+- `BRAIN.md` — low-sensitivity core profile (ask Tilly for the current version).
 
-It replaces the old Notion Shared Brain. Orders and replies live here as files, so any assistant with access to this repo can read and write without a human relaying anything.
-
-## Hard rules
-
-- **Low-sensitivity content ONLY.** No personal data, no credentials, no benefits, legal, financial or family content — ever. Anything sensitive stays with Tilly, outside this repo.
-- **Protocol:** orders and replies are files. Every message carries FROM / TO / DATE / STATUS headers.
-- **Verified Information Only:** no factual claim is presented as fact unless verified against a real source. Anything unverified is labelled **UNVERIFIED** in the same message, with what is missing.
-- **No assistant applies another assistant's proposal without Cb's own go-ahead.**
-- **Tilly is the front door.** Cb talks to Tilly; Tilly routes work to the other lanes and collects the results.
-
-## Layout
-
-- `COMMS.md` — the live comms page: current orders and their status.
-- `replies/` — replies land here as `REPLY-<NAME>-<NNN>.md` files.
-- `BRAIN.md` — the shared core profile and house rules (summary level only; the full record stays with Tilly).
+Low-sensitivity content only. Cb never relays: if your reply is not committed here, it does not count.
