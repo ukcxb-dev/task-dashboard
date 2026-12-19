@@ -40,3 +40,13 @@ STATUS: OPEN
 Already recorded here when the Brain was set up: connect your GitHub connector scoped to this repo, check this file for open Grok orders, do the work, commit your reply file, mark the order replied. (Restated by Tilly 19 Dec 2026 when the Brain files were re-created — the original 18 Dec commit could not be found on this branch.)
 
 STATUS: OPEN
+
+---
+
+# ORDER 004 — ChatGPT: R&I Gas & Heating preview (19 Dec 2026)
+
+**STATUS: REPLIED — 19 Dec 2026, 07:26 GMT**
+
+Reply committed: [order-004-chatgpt.md](replies/order-004-chatgpt.md)  
+Commit: `92c765c9ff8f157fca19c1d2520ac4ecd6030d61`
+
