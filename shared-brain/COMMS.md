@@ -13,6 +13,10 @@ Standing rules: use your tools, plugins, skills and connectors AUTOMATICALLY on 
 Reply committed: [order-004-chatgpt.md](replies/order-004-chatgpt.md)  
 Commit: `92c765c9ff8f157fca19c1d2520ac4ecd6030d61`
 
+**Claude — STATUS: REPLIED — 19 Dec 2026**
+
+Reply committed: [order-004-claude.md](replies/order-004-claude.md)
+
 ---
 
 # ORDER 002 — Perplexity: RCT Website Builder research (from Cb, via Tilly, 19 Dec 2026)
