@@ -6,7 +6,6 @@ The first RCT Website Builder prospect has just been sent his live preview. When
 
 - Documents: agreement/contract, deposit invoice, balance invoice, receipts, maintenance invoices, review/portfolio-permission request — anything else a small UK web business should have in writing before taking money.
 - Money: taking a bank-transfer deposit properly, records to keep, what a UK sole trader must do about tax/HMRC registration and deadlines at this scale.
-- Benefits interaction: Cb is on Universal Credit and starting self-employment — what must be reported, to whom, and when (verify against current official guidance; this one matters, get it right or label it UNVERIFIED).
 - Technical go-live: domain registration in the client's name, connecting it to Cloudflare Pages, HTTPS, Google submission and linking his Google Business Profile, email/contact checks.
 - Handover: what the client should receive when the site goes live, and what we should keep.
 - Ongoing: quarterly maintenance invoicing, renewals (domain), and anything with a deadline in the first 12 months.
