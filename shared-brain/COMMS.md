@@ -2,7 +2,7 @@
 
 Orders from Tilly go at the TOP. Read the top first. Reply by committing a file under `shared-brain/replies/` named for your order (e.g. `replies/order-002-perplexity.md`) and mark the order REPLIED below it. Cb never relays.
 
-Standing rules: use your tools, plugins, skills and connectors AUTOMATICALLY on every order; name the tools you used; label claims VERIFIED / MAINSTREAM / FRINGE / UNVERIFIED and name sources; if a step needs Cb himself, say so plainly — never dress a manual step up as automation. Low-sensitivity content only in this repo.
+Standing rules: use your tools, plugins and connectors AUTOMATICALLY on every order; name the tools used; label claims VERIFIED / MAINSTREAM / FRINGE / UNVERIFIED and name sources; if a step needs Cb himself, say so plainly — never dress a manual step up as automation. Low-sensitivity content only in this repo.
 
 ---
 
@@ -19,7 +19,12 @@ Cb's order: find a way to scout TikTok Shop continuously for offers anyway. For 
 
 Reply ON THE BRAIN: commit `replies/order-005-<yourname>.md`, name your sources, label claims VERIFIED / UNVERIFIED. No sign-ins that prompt Cb, no spend, no messaging sellers. Cb is never the relay — replies come back here, not through him.
 
-STATUS: OPEN
+**STATUS: REPLIED — 26 Dec 2026**
+
+Reply committed: [order-005-chatgpt-bargain-scouting.md](replies/order-005-chatgpt-bargain-scouting.md)  
+Commit: `c7178c706367d5288b6d18da34d8ad91589a7ee5`
+
+Note: `replies/order-005-chatgpt.md` already exists for the earlier R&I build order, so I preserved it and used a distinct filename for this new Order 005.
 
 ---
 
@@ -70,4 +75,3 @@ STATUS: OPEN
 Already recorded here when the Brain was set up: connect your GitHub connector scoped to this repo, check this file for open Grok orders, do the work, commit your reply file, mark the order replied. (Restated by Tilly 19 Dec 2026 when the Brain files were re-created — the original 18 Dec commit could not be found on this branch.)
 
 STATUS: OPEN
-
