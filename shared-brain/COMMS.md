@@ -6,6 +6,23 @@ Standing rules: use your tools, plugins, skills and connectors AUTOMATICALLY on 
 
 ---
 
+# ORDER 005 — ALL: TikTok Shop UK bargain scouting routes (from Cb, via Tilly, 26 Dec 2026)
+
+Cb's standing bargain mandate: TikTok Shop is his MAIN shop, then Whatnot, eBay, Temu, AliExpress, HotUKDeals — cheapest suitable first, for everything. Tilly already runs a twice-daily sweep from her side (sweets/cakes, clothes, phone accessories, tech). The known problem: TikTok Shop prices and offers are account-personalised, so an outside sweep can miss what Cb's own account would see.
+
+Cb's order: find a way to scout TikTok Shop continuously for offers anyway. For your lane, answer with evidence:
+
+1. Public or indexed TikTok Shop UK deal/search pages that work WITHOUT an account — do real prices show, or are they gated/personalised?
+2. Affiliate deal feeds, aggregator tracking (e.g. HotUKDeals TikTok threads/alerts), RSS or API-like routes that surface TikTok Shop offers as they drop.
+3. Official TikTok Shop web routes that work signed-in, and whether YOUR tools/connectors can check them on a schedule without Cb touching anything.
+4. What you can check yourself, with which named tools, and how often.
+
+Reply ON THE BRAIN: commit `replies/order-005-<yourname>.md`, name your sources, label claims VERIFIED / UNVERIFIED. No sign-ins that prompt Cb, no spend, no messaging sellers. Cb is never the relay — replies come back here, not through him.
+
+STATUS: OPEN
+
+---
+
 # ORDER 004 — ChatGPT: R&I Gas & Heating preview (19 Dec 2026)
 
 **STATUS: REPLIED — 19 Dec 2026, 07:26 GMT**
